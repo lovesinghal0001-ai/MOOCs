@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | LearnSphere</title>
+<meta name="description" content="Get in touch with the LearnSphere team.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+<section class="page-hero"><div class="container"><h1>We would love to hear from you</h1><p>Questions about courses, partnerships or teaching? Send us a message.</p></div></section>
+<section class="section"><div class="container contact">
+<div class="panel"><form class="form" id="contact-form" novalidate>
+<div class="row"><label>Full name<input type="text" data-v placeholder="Your name" autocomplete="name"><span class="err"></span></label>
+<label>Email<input type="email" data-v placeholder="you@example.com" autocomplete="email"><span class="err"></span></label></div>
+<label>Subject<select><option>General question</option><option>Course support</option><option>Become an instructor</option><option>Partnerships</option></select></label>
+<label>Message<textarea data-v placeholder="How can we help?"></textarea><span class="err"></span></label>
+<button class="btn btn-primary" type="submit">Send message</button><div class="ok" id="sent" role="status"></div></form></div>
+<div class="info">
+<div><span class="ico">E</span><div><strong>Email</strong><p>help@learnsphere.org</p></div></div>
+<div><span class="ico">P</span><div><strong>Phone</strong><p>+91 135 555 0142</p></div></div>
+<div><span class="ico">H</span><div><strong>Support hours</strong><p>Monday to Friday, 9am to 6pm IST</p></div></div></div>
+</div></section>
+</main>
+<footer id="site-footer"></footer>
+<script src="app.js"></script>
+</body>
+</html>
